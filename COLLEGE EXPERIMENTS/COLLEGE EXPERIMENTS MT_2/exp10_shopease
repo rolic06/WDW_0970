@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase Hamburger Navbar</title>
+<style>
+  body { margin: 0; }
+  .navbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; background: #222; color: white; padding: 0.8rem 1rem; }
+  .logo { font-size: 1.3rem; font-weight: bold; }
+  a { color: white; text-decoration: none; }
+  .menu a { display: inline-block; padding: 0 0.6rem; }
+  .actions a { margin-left: 1rem; font-weight: bold; }
+  h2, p { margin: 0; }
+  #toggle, .burger { display: none; }
+  @media (max-width: 768px) {
+    .burger { display: block; font-size: 1.8rem; cursor: pointer; }
+    .menu { display: none; order: 3; width: 100%; text-align: center; background: #333; margin-top: 0.5rem; }
+    .menu a { display: block; padding: 0.7rem; }
+    #toggle:checked ~ .menu { display: block; }
+  }
+</style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="burger">&#9776;</label>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Categories</a>
+      <a href="#">Deals</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="actions"><a href="#">Cart &#128722;</a><a href="#">Login</a></div>
+  </nav>
+  <h2>Welcome to ShopEase!</h2>
+  <p>Your one-stop destination for all shopping needs.</p>
+    <!-- Name: ROLIC GUPTA, Roll No: 2026B01010970, Course: CSE -->
+</body>
+</html>
