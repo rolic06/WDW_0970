@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navigation Menu</title>
+<style>
+  header { display: block; background: lightgray; text-align: center; padding: 10px; }
+  header span { display: inline; color: red; }
+  nav a { display: inline-block; margin: 10px 8px 0 0; padding: 6px 10px; background: lightblue; text-decoration: none; }
+  .menu2 a { float: left; background: lightgreen; }
+  .clear { clear: both; }
+</style>
+</head>
+<body>
+  <header>My <span>Website</span> Navigation</header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+  <nav class="menu2">
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Messages</a>
+    <a href="#">Logout</a>
+  </nav>
+  <div class="clear"></div>
+    <!-- Name: ROLIC GUPTA, Roll No: 2026B01010970, Course: CSE -->
+</body>
+</html>
