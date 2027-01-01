@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MT2</title>
+</head>
+<style>
+<body>
+    <form>
+        <fieldset>
+            <div class="form">
+    <H1 align="center">Student Registration Form</H1><br>
+
+    
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" required><br><br>
+
+             <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter Your Password" required><br><br>
+
+            <label for="gender">GENDER:</label><br>
+            <input type="radio" id="gender" name="gender" value="male" required>
+            <label for="gender">Male</label>
+            <input type="radio" id="gender" name="gender" value="female" required>
+            <label for="gender">Female</label>
+            <br><br>
+
+            <label for="course">Course:</label><br>
+            <input type="text" id="course" name="course" placeholder="Enter Your Course" required><br><br>
+
+            <input type="checkbox" id="terms" name="term" required><br>
+            <label  for="term" id="term">I agree to terms and conditions </label>
+            <br><br>
+
+        
+            <button type="sumbit" value="Register">Register</button>
+
+        
+        
+            </div>
+        
+    </fieldset>
+        
+    </form>
+</body>
+</style>
+</html>

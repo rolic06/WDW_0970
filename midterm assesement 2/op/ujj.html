@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .outer-box {
+            border: none;
+            border-radius: 20px;
+            padding: 30px;
+            background-color: #ffffff;
+            width: 520px;
+        }
+
+        .inner-box {
+            border: 1px solid #ccc;
+            border-radius: 15px;
+            padding: 25px;
+            background-color: #f9f9f9;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #020252;
+        }
+
+        .field {
+            margin-top: 15px;
+        }
+
+        .field label {
+            color: #020252;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .field .instruction {
+            color: #020252;
+            font-size: 13px;
+            font-style: italic;
+            margin-bottom: 6px;
+        }
+
+        .field .line {
+            width: 100%;
+            border: none;
+            border-bottom: 2px solid #020252;
+            padding: 8px 5px;
+            font-size: 14px;
+            outline: none;
+            background: transparent;
+        }
+
+        .field .line:focus {
+            border-bottom-color: #020252;
+        }
+
+        .gender-options {
+            margin-top: 8px;
+        }
+
+        .gender-options label {
+            color: #020252;
+            font-weight: bold;
+            display: inline;
+            margin-right: 20px;
+        }
+
+        .checkbox-group {
+            margin-top: 15px;
+        }
+
+        .checkbox-group label {
+            color: #020252;
+            font-weight: bold;
+        }
+
+        .register-btn {
+            display: block;
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #020252;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .register-btn:hover {
+            background-color: #020252;
+        }
+    </style>
+</head>
+<body>
+
+<div class="outer-box">
+    <h2>Student Registration Form</h2>
+    <div class="inner-box">
+        <form>
+            <div class="field">
+                <label for="name">Name</label>
+                <p class="instruction">Enter your full name</p>
+                <input type="text" id="name" name="name" class="line" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Email</label>
+                <p class="instruction">Enter your email</p>
+                <input type="email" id="email" name="email" class="line" required>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <p class="instruction">Enter your password</p>
+                <input type="password" id="password" name="password" class="line" required>
+            </div>
+
+            <div class="field">
+                <label>Gender</label>
+                <p class="instruction">Select your gender</p>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="course">Course</label>
+                <p class="instruction">Select your course</p>
+                <input type="text" id="course" name="course" class="line" required>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I agree to the Terms and Conditions</label>
+            </div>
+
+            <button type="submit" class="register-btn">Register</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
