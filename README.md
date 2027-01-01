@@ -39,7 +39,7 @@ Check out my **`wdw_0970`** repository, where I document my hands-on practice an
 
 ### 📫 Connect With Me
 - 💼 **LinkedIn:** [://linkedin.com](https://linkedin.com)
-- 📧 **Email:** rolicjee20256@gmail.com
+- 📧 **Email:** rolicjee2025@gmail.com
 
 ---
 ⭐️ *Thanks for stopping by! Feel free to check out my `wdw` repo and follow my coding journey.*
